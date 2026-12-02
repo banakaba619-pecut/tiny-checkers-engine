@@ -13,6 +13,8 @@ plus a runtime-generated 3-piece endgame tablebase (KvK + KKvK).
 
 House-ladder practice trials (24 games each): 1244 / 1267 / 1297,
 mean Elo 1,269 — up from 1,174 for the previous version.
+Self-play vs the previous version (320 games each): Texel +34 ± 20 Elo;
+trial walls 214–250 s of the 360 s thinking budget.
 
 ## Run
 
